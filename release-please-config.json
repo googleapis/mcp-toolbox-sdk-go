@@ -15,6 +15,7 @@
       "release-type": "go",
       "package-name": "github.com/googleapis/mcp-toolbox-sdk-go/core",
       "component": "core",
+      "release-as": "1.2.1",
       "extra-files": [
         "transport/mcp/version.go"
       ]
