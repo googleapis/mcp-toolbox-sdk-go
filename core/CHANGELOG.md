@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.2.1](https://github.com/googleapis/mcp-toolbox-sdk-go/compare/core/v1.2.0...core/v1.2.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **core:** disable HTTP redirects and escape toolset names in URLs ([#373](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/373)) ([ac8de7f](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/ac8de7fec29c267ded21ce6a9e4727f217d42224))
+
+
+### Miscellaneous Chores
+
+* **ci:** move CI to Go 1.26 ([#370](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/370)) ([81ee963](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/81ee963007151202ba8b3a7a3f9f9c12a09e858e))
+* **deps:** bump google.golang.org/grpc from 1.82.1 to 1.83.2 in /core ([#348](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/348)) ([0222d6e](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/0222d6eaa5f8080b660df1e027203eb426296415))
+* **deps:** update all non-major dependencies ([#153](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/153)) ([fdcdbfa](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/fdcdbfa03503304c972d759aafc1c170cc4ef783))
+* **deps:** update mcp toolbox server for integration tests to v1.11.0 ([#349](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/349)) ([2dd3c58](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/2dd3c58d86faa697c0ae8a104ba73926b3fa54a2))
+* **deps:** update mcp toolbox server for integration tests to v1.17.0 ([#353](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/353)) ([4e28752](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/4e28752db666217f727a043aeed9229b1c5f233d))
+* **deps:** update mcp toolbox server for integration tests to v1.19.0 ([#374](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/374)) ([d553e92](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/d553e927b95dd980087260312343d3c04bc71c00))
+* **deps:** update module github.com/go-jose/go-jose/v4 to v4.1.6 [security] ([#358](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/358)) ([30df890](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/30df8909f46b2e3bd946ed15c697a611b3969689))
+* **deps:** update module go.opentelemetry.io/otel/sdk to v1.45.0 [security] ([#356](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/356)) ([fae469b](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/fae469b740f0d15eead9a1a730846dfb23b4a524))
+* **deps:** update module go.opentelemetry.io/otel/sdk to v1.47.0 [security] ([#363](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/363)) ([3a59079](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/3a590796bdeff9cb724d021b8989baf865967784))
+* **tbadk:** bump adk/v2 to v2.9.1 and CI Go to 1.26.10 ([#377](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/377)) ([c4e771a](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/c4e771a7e5e2d3053b73e294ac6aade64ccd2f32))
+* **tbgenkit:** release 0.10.0 ([#342](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/342)) ([50bb46b](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/50bb46b465a3bd6b00bd7fbc23961bc0b6e3e998))
+
 ## [1.2.0](https://github.com/googleapis/mcp-toolbox-sdk-go/compare/core/v1.1.0...core/v1.2.0) (2026-09-01)
 
 
