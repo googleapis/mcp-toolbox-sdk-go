@@ -70,8 +70,8 @@ github.com/googleapis/enterprise-certificate-proxy v0.3.25 h1:n/6K8rCcoQQjGZ+o5i
 github.com/googleapis/enterprise-certificate-proxy v0.3.25/go.mod h1:hEjCmnoakQzv5ImLUp6alkY7XgLlNoAxwTXmhHHNIsI=
 github.com/googleapis/gax-go/v2 v2.27.1 h1:inIJN95bs7elpT5vLMPVrH15REtfKuny3Wpdc7Q+7xA=
 github.com/googleapis/gax-go/v2 v2.27.1/go.mod h1:pOEcLAqFkNzvxW2TbbXzRoOc7BFAoDWj7n0QniBN/9o=
-github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.0 h1:k0pE6gBiW9RAYIfJnAh+ZqTG33+NXiKSUwHtQLmwCpA=
-github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.0/go.mod h1:NrLXP/ZL2wix2KDWMxPnfSg/HqqaoqXirvOl9cOQyaQ=
+github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.1 h1:qfI091wmW4QsbC5wqTGtVSLLO1iQ3BJGNf5Apy6sYzs=
+github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.1/go.mod h1:pJAEzh9ipL2Eyl2/HNHVNTd0DqUWqR8tPpZfYJEohHo=
 github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4 h1:PYKzliEgITjLJoJqbV90S0YRaG8LNAsICH6fp6MApC0=
 github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4/go.mod h1:r4w70xmWCQKmi1ONH4KIaBptdivuRPyosB9RmPlGEwA=
 github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10 h1:GFCKgmp0tecUJ0sJuv4pzYCqS9+RGSn52M3FUwPs+uo=
