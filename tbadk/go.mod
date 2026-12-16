@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	cloud.google.com/go/secretmanager v1.25.0
 	cloud.google.com/go/storage v1.71.1
-	github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.0
+	github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/adk/v2 v2.9.1

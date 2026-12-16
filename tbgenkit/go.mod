@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/secretmanager v1.25.0
 	cloud.google.com/go/storage v1.71.1
 	github.com/firebase/genkit/go v1.14.0
-	github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.0
+	github.com/googleapis/mcp-toolbox-sdk-go/core v1.2.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.317.0
