@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.2](https://github.com/googleapis/mcp-toolbox-sdk-go/compare/core/v1.2.1...core/v1.2.2) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* **deps:** update all non-major dependencies ([#378](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/378)) ([a42f4d7](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/a42f4d7cf11419c41570fd6eb03fcee280d7070c))
+
 ## [1.2.1](https://github.com/googleapis/mcp-toolbox-sdk-go/compare/core/v1.2.0...core/v1.2.1) (2026-12-14)
 
 
