@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.2](https://github.com/googleapis/mcp-toolbox-sdk-go/compare/tbgenkit/v0.10.1...tbgenkit/v0.10.2) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* **deps:** update all non-major dependencies ([#378](https://github.com/googleapis/mcp-toolbox-sdk-go/issues/378)) ([a42f4d7](https://github.com/googleapis/mcp-toolbox-sdk-go/commit/a42f4d7cf11419c41570fd6eb03fcee280d7070c))
+
 ## [0.10.1](https://github.com/googleapis/mcp-toolbox-sdk-go/compare/tbgenkit/v0.10.0...tbgenkit/v0.10.1) (2026-12-16)
 
 
