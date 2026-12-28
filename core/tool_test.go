@@ -960,6 +960,32 @@ func TestToolboxTool_Invoke(t *testing.T) {
 		}
 	})
 
+	t.Run("Success Path - One of several alternative auth services added with ToolFrom", func(t *testing.T) {
+		server := newMockMCPServer(func(req jsonRPCRequest) (any, error) {
+			return map[string]any{
+				"content": []map[string]string{{"type": "text", "text": "ok"}},
+			}, nil
+		})
+		defer server.Close()
+
+		tool := createBaseTool(server.Client(), server.URL)
+		tool.requiredAuthnParams = map[string][]string{"user_location": {"google", "okta"}}
+		tool.requiredAuthzTokens = []string{"google", "okta"}
+
+		authedTool, err := tool.ToolFrom(WithAuthTokenString("google", "google-token"))
+		if err != nil {
+			t.Fatalf("ToolFrom failed unexpectedly: %v", err)
+		}
+		if _, err := authedTool.Invoke(context.Background(), map[string]any{"city": "London"}); err != nil {
+			t.Errorf("Invoke failed although one of the alternative auth services was provided: %v", err)
+		}
+
+		_, err = tool.Invoke(context.Background(), map[string]any{"city": "London"})
+		if err == nil || !strings.Contains(err.Error(), "permission error: auth service 'google' or 'okta' is required") {
+			t.Errorf("Incorrect error when no alternative auth service is provided. Got: %v", err)
+		}
+	})
+
 	t.Run("Negative Test - Fails when server returns an error status with non-JSON body", func(t *testing.T) {
 		// MCP server returns 500
 		server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
