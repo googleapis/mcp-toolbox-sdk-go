@@ -368,22 +368,18 @@ func (tt *ToolboxTool) Invoke(ctx context.Context, input map[string]any) (any, e
 	}
 
 	// 2. Ensure all authentication tokens required by the tool are available.
-	if len(tt.requiredAuthnParams) > 0 || len(tt.requiredAuthzTokens) > 0 {
-		reqAuthServices := make(map[string]struct{})
-		for _, services := range tt.requiredAuthnParams {
-			for _, service := range services {
-				reqAuthServices[service] = struct{}{}
-			}
-		}
-		for _, service := range tt.requiredAuthzTokens {
-			reqAuthServices[service] = struct{}{}
-		}
-
-		for service := range reqAuthServices {
-			if _, ok := tt.authTokenSources[service]; !ok {
-				return nil, fmt.Errorf("permission error: auth service '%s' is required to invoke this tool but was not provided", service)
-			}
-		}
+	// Services listed for one requirement are alternatives, so any one of them is enough.
+	missingAuthnParams, missingAuthzTokens, _ := identifyAuthRequirements(
+		tt.requiredAuthnParams,
+		tt.requiredAuthzTokens,
+		tt.authTokenSources,
+	)
+	missingServices := missingAuthzTokens
+	for _, services := range missingAuthnParams {
+		missingServices = services
+	}
+	if len(missingServices) > 0 {
+		return nil, fmt.Errorf("permission error: auth service '%s' is required to invoke this tool but was not provided", strings.Join(missingServices, "' or '"))
 	}
 
 	// 3. Validate user input and build finalPayload.
